@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Brasa & Mesa: Reserva com clima de noite memorável." />
+    <meta property="og:title" content="Brasa & Mesa | Restaurante" />
+    <meta property="og:description" content="Cardápio, ocasião e horário se encontram antes da pessoa chamar a casa." />
+    <meta name="theme-color" content="#25110e" />
+    <title>Brasa & Mesa | Restaurante</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="premium-page demo-brasa-mesa" style="--ink:#25110e;--accent:#c96038;--paper:#fff3e7;--soft:#efc29c;--deep:#401a14">
+    <div class="motion-field" aria-hidden="true"><span></span><span></span><span></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top"><span class="brand-mark">BM</span><span><strong>Brasa & Mesa</strong><small>Restaurante</small></span></a>
+      <nav class="desktop-nav"><a href="#menu">Menu</a><a href="#reserve">Reserva</a><a href="#events">Eventos</a></nav>
+      <div class="header-actions"><a class="button button-primary" href="#contact"><i data-lucide="message-circle"></i>Contato</a><button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu"><i data-lucide="menu"></i></button></div>
+    </header>
+    <nav class="mobile-nav" data-mobile-nav><a href="#menu">Menu</a><a href="#reserve">Reserva</a><a href="#events">Eventos</a></nav>
+    <main id="top">
+    <section class="brasa-hero">
+      <div class="brasa-bg"><img  src="assets/hero.png" alt="Brasa & Mesa - Restaurante" /></div>
+      <div class="brasa-copy"><p class="eyebrow">Restaurante de brasa</p><h1>Reserva com clima de noite memorável.</h1><p>Cardápio, ocasião e horário se encontram antes da pessoa chamar a casa.</p><a class="button button-primary" href="#reserve">Reservar mesa</a></div>
+      <div class="brasa-menu-card"><span>hoje</span><strong>corte da casa</strong><small>brasa, vinho e sobremesa</small></div>
+    </section>
+    <section class="stats-band" aria-label="Indicadores Brasa & Mesa">
+      <article><strong data-counter data-target="3" data-pad="2">0</strong><span>momentos do menu</span></article><article><strong data-counter data-target="4" data-pad="2">0</strong><span>tipos de reserva</span></article><article><strong data-counter data-target="10" data-pad="2">0</strong><span>pessoas no pré-filtro</span></article>
+    </section>
+    <section class="brasa-menu" id="menu"><article><span>entrada</span><h3>Pão natural</h3></article><article><span>brasa</span><h3>Corte autoral</h3></article><article><span>bar</span><h3>Drink defumado</h3></article></section>
+    <section class="brasa-reserve" id="reserve"><div><p class="eyebrow">Reserva com intenção</p><h2>Ocasião, pessoas e janela.</h2></div><form class="tool-panel" data-brief-form><label>Ocasião<select name="ocasiao"><option>Jantar casual</option><option>Aniversário</option><option>Almoço executivo</option><option>Evento privado</option></select></label><label>Pessoas<select name="pessoas"><option>2 pessoas</option><option>4 pessoas</option><option>6 pessoas</option><option>10+ pessoas</option></select></label><label>Janela<select name="janela"><option>Almoço</option><option>Happy hour</option><option>Jantar</option><option>Fim de semana</option></select></label><button class="button button-dark" type="submit">Gerar reserva</button><p class="tool-result" data-result></p></form></section>
+    <section class="events" id="events"><h2>Eventos pequenos, margem grande.</h2><p>O site captura aniversários, datas especiais e reservas corporativas com contexto antes do contato.</p></section>
+    <section class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <h2>Reservar no Brasa & Mesa</h2>
+      <p>Conte o essencial e receba uma mensagem pronta para abrir no WhatsApp com contexto.</p>
+    </div>
+    <form class="lead-form" data-lead-form>
+      <label>Nome<input name="nome" required placeholder="Seu nome" /></label>
+      <label>Interesse<input name="interesse" required placeholder="Reserva, evento, cardápio..." /></label>
+      <button class="button button-dark" type="submit">Preparar mensagem</button>
+      <p class="form-feedback" data-feedback></p>
+    </form>
+  </section>
+  </main>
+    <footer class="site-footer"><span>Brasa & Mesa</span><span>Site, automação e captação por Elévia Tech</span></footer>
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20Brasa%20%26%20Mesa%20e%20quero%20atendimento." target="_blank" rel="noopener"><i data-lucide="phone-call"></i><span>WhatsApp</span></a>
+      <button class="assistant-toggle" data-assistant-toggle type="button" aria-label="Abrir assistente"><i data-lucide="sparkles"></i></button>
+    </div>
+    <section class="assistant-panel" data-assistant-panel>
+      <header><div><strong>Assistente Brasa & Mesa</strong><span>Pré-atendimento inteligente</span></div><button type="button" data-assistant-close aria-label="Fechar"><i data-lucide="x"></i></button></header>
+      <div class="assistant-messages" data-assistant-messages><div class="assistant-message bot">Oi. Posso organizar sua dúvida e levar para o atendimento já com contexto.</div></div>
+      <div class="assistant-quick"><button type="button" data-chat="agenda">Agenda</button><button type="button" data-chat="duvida">Tenho dúvida</button><button type="button" data-chat="orcamento">Quero atendimento</button></div>
+      <form class="assistant-form" data-assistant-form><input name="message" placeholder="Digite sua dúvida" autocomplete="off" /><button type="submit"><i data-lucide="send"></i></button></form>
+    </section>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

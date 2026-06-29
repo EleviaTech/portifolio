@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Nova Chave Imóveis: Busca qualificada antes da visita." />
+    <meta property="og:title" content="Nova Chave Imóveis | Imobiliária" />
+    <meta property="og:description" content="O lead chega com objetivo, bairro, orçamento e estilo de imóvel. Menos ruído, mais visita boa." />
+    <meta name="theme-color" content="#101b2c" />
+    <title>Nova Chave Imóveis | Imobiliária</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="premium-page demo-nova-chave-imoveis" style="--ink:#101b2c;--accent:#b58a4a;--paper:#f5f7fb;--soft:#dce3ee;--deep:#1d3558">
+    <div class="motion-field" aria-hidden="true"><span></span><span></span><span></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top"><span class="brand-mark">NC</span><span><strong>Nova Chave Imóveis</strong><small>Imobiliária</small></span></a>
+      <nav class="desktop-nav"><a href="#search">Busca</a><a href="#listings">Imóveis</a><a href="#valuation">Avaliação</a></nav>
+      <div class="header-actions"><a class="button button-primary" href="#contact"><i data-lucide="message-circle"></i>Contato</a><button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu"><i data-lucide="menu"></i></button></div>
+    </header>
+    <nav class="mobile-nav" data-mobile-nav><a href="#search">Busca</a><a href="#listings">Imóveis</a><a href="#valuation">Avaliação</a></nav>
+    <main id="top">
+    <section class="imoveis-hero">
+      <figure><img  src="assets/hero.png" alt="Nova Chave Imóveis - Imobiliária" /></figure>
+      <div class="search-card" id="search"><p class="eyebrow">Busca inteligente</p><h1>Busca qualificada antes da visita.</h1><p>O lead chega com objetivo, bairro, orçamento e estilo de imóvel. Menos ruído, mais visita boa.</p><form data-brief-form><label>Objetivo<select name="objetivo"><option>Comprar</option><option>Alugar</option><option>Investir</option><option>Avaliar imóvel</option></select></label><label>Bairro<input name="bairro" placeholder="Bairro desejado" /></label><label>Perfil<select name="perfil"><option>Apartamento</option><option>Casa</option><option>Comercial</option><option>Alto padrão</option></select></label><button class="button button-dark" type="submit">Gerar busca</button><p class="tool-result" data-result></p></form></div>
+    </section>
+    <section class="stats-band" aria-label="Indicadores Nova Chave Imóveis">
+      <article><strong data-counter data-target="3" data-pad="2">0</strong><span>perfis de busca</span></article><article><strong data-counter data-target="6" data-pad="2">0</strong><span>filtros-chave</span></article><article><strong data-counter data-target="1" data-pad="2">0</strong><span>lead qualificado</span></article>
+    </section>
+    <section class="imoveis-listings" id="listings"><article><img  src="assets/hero.png" alt="Nova Chave Imóveis - Imobiliária" /><h3>Vista urbana</h3><p>Perfil executivo.</p></article><article><img  src="assets/hero.png" alt="Nova Chave Imóveis - Imobiliária" /><h3>Casa jardim</h3><p>Família e área externa.</p></article><article><img  src="assets/hero.png" alt="Nova Chave Imóveis - Imobiliária" /><h3>Compacto premium</h3><p>Investimento e mobilidade.</p></article></section>
+    <section class="valuation" id="valuation"><h2>Avaliação com contexto.</h2><p>Proprietário informa tipo, bairro e momento. A imobiliária responde com menos achismo e mais direção.</p></section>
+    <section class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <h2>Falar com corretor</h2>
+      <p>Conte o essencial e receba uma mensagem pronta para abrir no WhatsApp com contexto.</p>
+    </div>
+    <form class="lead-form" data-lead-form>
+      <label>Nome<input name="nome" required placeholder="Seu nome" /></label>
+      <label>Interesse<input name="interesse" required placeholder="Compra, aluguel, avaliação..." /></label>
+      <button class="button button-dark" type="submit">Preparar mensagem</button>
+      <p class="form-feedback" data-feedback></p>
+    </form>
+  </section>
+  </main>
+    <footer class="site-footer"><span>Nova Chave Imóveis</span><span>Site, automação e captação por Elévia Tech</span></footer>
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20Nova%20Chave%20Im%C3%B3veis%20e%20quero%20atendimento." target="_blank" rel="noopener"><i data-lucide="phone-call"></i><span>WhatsApp</span></a>
+      <button class="assistant-toggle" data-assistant-toggle type="button" aria-label="Abrir assistente"><i data-lucide="sparkles"></i></button>
+    </div>
+    <section class="assistant-panel" data-assistant-panel>
+      <header><div><strong>Assistente Nova Chave Imóveis</strong><span>Pré-atendimento inteligente</span></div><button type="button" data-assistant-close aria-label="Fechar"><i data-lucide="x"></i></button></header>
+      <div class="assistant-messages" data-assistant-messages><div class="assistant-message bot">Oi. Posso organizar sua dúvida e levar para o atendimento já com contexto.</div></div>
+      <div class="assistant-quick"><button type="button" data-chat="agenda">Agenda</button><button type="button" data-chat="duvida">Tenho dúvida</button><button type="button" data-chat="orcamento">Quero atendimento</button></div>
+      <form class="assistant-form" data-assistant-form><input name="message" placeholder="Digite sua dúvida" autocomplete="off" /><button type="submit"><i data-lucide="send"></i></button></form>
+    </section>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

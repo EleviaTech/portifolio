@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Bella Nails: Unhas que viram assinatura visual." />
+    <meta property="og:title" content="Bella Nails | Nail studio" />
+    <meta property="og:description" content="Curadoria de formato, acabamento e ocasião para chegar no atendimento com referência clara." />
+    <meta name="theme-color" content="#24151f" />
+    <title>Bella Nails | Nail studio</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="premium-page demo-bella-nails" style="--ink:#24151f;--accent:#c76d9a;--paper:#fff4f8;--soft:#f5d8e6;--deep:#6f284a">
+    <div class="motion-field" aria-hidden="true"><span></span><span></span><span></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top"><span class="brand-mark">BN</span><span><strong>Bella Nails</strong><small>Nail studio</small></span></a>
+      <nav class="desktop-nav"><a href="#lookbook">Lookbook</a><a href="#builder">Nail lab</a><a href="#agenda">Agenda</a></nav>
+      <div class="header-actions"><a class="button button-primary" href="#contact"><i data-lucide="message-circle"></i>Contato</a><button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu"><i data-lucide="menu"></i></button></div>
+    </header>
+    <nav class="mobile-nav" data-mobile-nav><a href="#lookbook">Lookbook</a><a href="#builder">Nail lab</a><a href="#agenda">Agenda</a></nav>
+    <main id="top">
+    <section class="bella-hero">
+      <div class="bella-bg"><img  src="assets/hero.png" alt="Bella Nails - Nail studio" /></div>
+      <div class="bella-copy">
+        <p class="eyebrow">Nail atelier</p>
+        <h1>Unhas que viram assinatura visual.</h1>
+        <p>Curadoria de formato, acabamento e ocasião para chegar no atendimento com referência clara.</p>
+        <a class="button button-primary" href="#builder"><i data-lucide="wand-sparkles"></i>Montar referência</a>
+      </div>
+      <aside class="style-ticket"><span>mood</span><strong>soft chrome</strong><small>formato + técnica + ocasião</small></aside>
+      <div class="polish-strip"><b></b><b></b><b></b><b></b><b></b></div>
+    </section>
+    <section class="stats-band" aria-label="Indicadores Bella Nails">
+      <article><strong data-counter data-target="4" data-pad="2">0</strong><span>acabamentos assinatura</span></article><article><strong data-counter data-target="12" data-pad="2">0</strong><span>cores em curadoria</span></article><article><strong data-counter data-target="30" data-pad="2">0</strong><span>min de briefing salvo</span></article>
+    </section>
+    <section class="bella-lookbook" id="lookbook">
+      <article class="look-main"><img  src="assets/hero.png" alt="Bella Nails - Nail studio" /><span>clean gel</span></article>
+      <article><img  src="assets/hero.png" alt="Bella Nails - Nail studio" /><span>bridal nude</span></article>
+      <article><img  src="assets/hero.png" alt="Bella Nails - Nail studio" /><span>chrome art</span></article>
+      <article class="look-note"><h2>Referência certa evita retrabalho.</h2><p>A cliente escolhe estilo e chega com briefing visual antes da agenda.</p></article>
+    </section>
+    <section class="bella-builder" id="builder">
+      <div><p class="eyebrow">Nail lab</p><h2>Formato, técnica e ocasião em uma mensagem só.</h2></div>
+      <form class="tool-panel ticket-panel" data-brief-form>
+        <label>Formato<select name="formato"><option>Amendoada</option><option>Quadrada</option><option>Bailarina</option><option>Oval curta</option></select></label>
+        <label>Técnica<select name="tecnica"><option>Banho de gel</option><option>Soft gel</option><option>Blindagem</option><option>Nail art</option></select></label>
+        <label>Ocasião<select name="ocasiao"><option>Rotina elegante</option><option>Evento</option><option>Noiva</option><option>Viagem</option></select></label>
+        <button class="button button-dark" type="submit">Gerar briefing</button>
+        <p class="tool-result" data-result></p>
+      </form>
+    </section>
+    <section class="bella-agenda" id="agenda"><h2>Agenda com intenção estética.</h2><p>A conversa começa com estilo, durabilidade e ocasião. O atendimento fica mais rápido e mais premium.</p></section>
+    <section class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <h2>Agendar Bella Nails</h2>
+      <p>Conte o essencial e receba uma mensagem pronta para abrir no WhatsApp com contexto.</p>
+    </div>
+    <form class="lead-form" data-lead-form>
+      <label>Nome<input name="nome" required placeholder="Seu nome" /></label>
+      <label>Interesse<input name="interesse" required placeholder="Banho de gel, nail art, manutenção..." /></label>
+      <button class="button button-dark" type="submit">Preparar mensagem</button>
+      <p class="form-feedback" data-feedback></p>
+    </form>
+  </section>
+  </main>
+    <footer class="site-footer"><span>Bella Nails</span><span>Site, automação e captação por Elévia Tech</span></footer>
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20Bella%20Nails%20e%20quero%20atendimento." target="_blank" rel="noopener"><i data-lucide="phone-call"></i><span>WhatsApp</span></a>
+      <button class="assistant-toggle" data-assistant-toggle type="button" aria-label="Abrir assistente"><i data-lucide="sparkles"></i></button>
+    </div>
+    <section class="assistant-panel" data-assistant-panel>
+      <header><div><strong>Assistente Bella Nails</strong><span>Pré-atendimento inteligente</span></div><button type="button" data-assistant-close aria-label="Fechar"><i data-lucide="x"></i></button></header>
+      <div class="assistant-messages" data-assistant-messages><div class="assistant-message bot">Oi. Posso organizar sua dúvida e levar para o atendimento já com contexto.</div></div>
+      <div class="assistant-quick"><button type="button" data-chat="agenda">Agenda</button><button type="button" data-chat="duvida">Tenho dúvida</button><button type="button" data-chat="orcamento">Quero atendimento</button></div>
+      <form class="assistant-form" data-assistant-form><input name="message" placeholder="Digite sua dúvida" autocomplete="off" /><button type="submit"><i data-lucide="send"></i></button></form>
+    </section>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

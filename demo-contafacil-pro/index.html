@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ContaFácil Pro: Contabilidade com cara de produto digital." />
+    <meta property="og:title" content="ContaFácil Pro | Contabilidade" />
+    <meta property="og:description" content="Diagnóstico por fase da empresa, rotina fiscal visível e atendimento consultivo sem burocratês." />
+    <meta name="theme-color" content="#0c2037" />
+    <title>ContaFácil Pro | Contabilidade</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="premium-page demo-contafacil-pro" style="--ink:#0c2037;--accent:#2f7d68;--paper:#f2f8f6;--soft:#d7ede6;--deep:#13345a">
+    <div class="motion-field" aria-hidden="true"><span></span><span></span><span></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top"><span class="brand-mark">CF</span><span><strong>ContaFácil Pro</strong><small>Contabilidade</small></span></a>
+      <nav class="desktop-nav"><a href="#dashboard">Painel</a><a href="#diagnosis">Diagnóstico</a><a href="#plans">Rotina</a></nav>
+      <div class="header-actions"><a class="button button-primary" href="#contact"><i data-lucide="message-circle"></i>Contato</a><button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu"><i data-lucide="menu"></i></button></div>
+    </header>
+    <nav class="mobile-nav" data-mobile-nav><a href="#dashboard">Painel</a><a href="#diagnosis">Diagnóstico</a><a href="#plans">Rotina</a></nav>
+    <main id="top">
+    <section class="conta-hero">
+      <div><p class="eyebrow">Backoffice digital</p><h1>Contabilidade com cara de produto digital.</h1><p>Diagnóstico por fase da empresa, rotina fiscal visível e atendimento consultivo sem burocratês.</p><a class="button button-primary" href="#diagnosis">Fazer diagnóstico</a></div>
+      <div class="dashboard" id="dashboard"><div class="dash-top"><img  src="assets/hero.png" alt="ContaFácil Pro - Contabilidade" /></div><div class="dash-grid"><span>Fiscal em dia</span><span>Folha prevista</span><span>Notas mapeadas</span><span>Rotina mensal</span></div></div>
+    </section>
+    <section class="stats-band" aria-label="Indicadores ContaFácil Pro">
+      <article><strong data-counter data-target="4" data-pad="2">0</strong><span>rotinas visíveis</span></article><article><strong data-counter data-target="3" data-pad="2">0</strong><span>fases da empresa</span></article><article><strong data-counter data-target="1" data-pad="2">0</strong><span>diagnóstico fiscal</span></article>
+    </section>
+    <section class="conta-diagnosis" id="diagnosis"><div><p class="eyebrow">Diagnóstico empresarial</p><h2>Perfil, fase e principal dor antes do atendimento.</h2></div><form class="tool-panel" data-brief-form><label>Perfil<select name="perfil"><option>MEI</option><option>Simples Nacional</option><option>Lucro Presumido</option><option>Prestador de serviço</option></select></label><label>Dor atual<select name="dor"><option>Impostos confusos</option><option>Folha e pró-labore</option><option>Emissão de nota</option><option>Planejamento financeiro</option></select></label><button class="button button-dark" type="submit">Gerar diagnóstico</button><p class="tool-result" data-result></p></form></section>
+    <section class="conta-plans" id="plans"><article><h3>Abertura</h3><p>CNPJ, enquadramento e rotina inicial.</p></article><article><h3>Operação</h3><p>Fiscal, folha e obrigações mensais.</p></article><article><h3>Crescimento</h3><p>Indicadores, retirada e planejamento.</p></article></section>
+    <section class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <h2>Falar com contador</h2>
+      <p>Conte o essencial e receba uma mensagem pronta para abrir no WhatsApp com contexto.</p>
+    </div>
+    <form class="lead-form" data-lead-form>
+      <label>Nome<input name="nome" required placeholder="Seu nome" /></label>
+      <label>Interesse<input name="interesse" required placeholder="Abrir empresa, impostos, folha..." /></label>
+      <button class="button button-dark" type="submit">Preparar mensagem</button>
+      <p class="form-feedback" data-feedback></p>
+    </form>
+  </section>
+  </main>
+    <footer class="site-footer"><span>ContaFácil Pro</span><span>Site, automação e captação por Elévia Tech</span></footer>
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20ContaF%C3%A1cil%20Pro%20e%20quero%20atendimento." target="_blank" rel="noopener"><i data-lucide="phone-call"></i><span>WhatsApp</span></a>
+      <button class="assistant-toggle" data-assistant-toggle type="button" aria-label="Abrir assistente"><i data-lucide="sparkles"></i></button>
+    </div>
+    <section class="assistant-panel" data-assistant-panel>
+      <header><div><strong>Assistente ContaFácil Pro</strong><span>Pré-atendimento inteligente</span></div><button type="button" data-assistant-close aria-label="Fechar"><i data-lucide="x"></i></button></header>
+      <div class="assistant-messages" data-assistant-messages><div class="assistant-message bot">Oi. Posso organizar sua dúvida e levar para o atendimento já com contexto.</div></div>
+      <div class="assistant-quick"><button type="button" data-chat="agenda">Agenda</button><button type="button" data-chat="duvida">Tenho dúvida</button><button type="button" data-chat="orcamento">Quero atendimento</button></div>
+      <form class="assistant-form" data-assistant-form><input name="message" placeholder="Digite sua dúvida" autocomplete="off" /><button type="submit"><i data-lucide="send"></i></button></form>
+    </section>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

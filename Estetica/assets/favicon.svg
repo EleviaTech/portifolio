@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ClaraVita">
+  <rect width="64" height="64" rx="16" fill="#255f62"/>
+  <path d="M20 18c-4 4-6 9-6 15 0 9 7 16 16 16 6 0 11-3 14-7l-6-4c-2 3-5 5-9 5-5 0-9-4-9-10 0-4 1-7 4-10 2-2 5-3 8-3 4 0 7 2 9 5l6-4c-3-5-8-8-15-8-5 0-9 2-12 5z" fill="#fff"/>
+  <path d="M42 16h8L35 49h-7L42 16z" fill="#f4b8a6"/>
+</svg>

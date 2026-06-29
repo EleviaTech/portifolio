@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Vitta Estética: Avaliação primeiro. Procedimento depois." />
+    <meta property="og:title" content="Vitta Estética | Clínica estética" />
+    <meta property="og:description" content="Um fluxo clínico para entender objetivo, sensibilidade e prazo antes de indicar qualquer protocolo." />
+    <meta name="theme-color" content="#14231d" />
+    <title>Vitta Estética | Clínica estética</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="premium-page demo-vitta-estetica" style="--ink:#14231d;--accent:#748d78;--paper:#f4f8f2;--soft:#dfeadc;--deep:#263f34">
+    <div class="motion-field" aria-hidden="true"><span></span><span></span><span></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top"><span class="brand-mark">VE</span><span><strong>Vitta Estética</strong><small>Clínica estética</small></span></a>
+      <nav class="desktop-nav"><a href="#scan">Avaliação</a><a href="#protocols">Protocolos</a><a href="#contact">Consulta</a></nav>
+      <div class="header-actions"><a class="button button-primary" href="#contact"><i data-lucide="message-circle"></i>Contato</a><button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu"><i data-lucide="menu"></i></button></div>
+    </header>
+    <nav class="mobile-nav" data-mobile-nav><a href="#scan">Avaliação</a><a href="#protocols">Protocolos</a><a href="#contact">Consulta</a></nav>
+    <main id="top">
+    <section class="vitta-hero">
+      <figure><img  src="assets/hero.png" alt="Vitta Estética - Clínica estética" /><span class="scan-beam"></span></figure>
+      <div class="vitta-copy">
+        <p class="eyebrow">Skin intelligence</p>
+        <h1>Avaliação primeiro. Procedimento depois.</h1>
+        <p>Um fluxo clínico para entender objetivo, sensibilidade e prazo antes de indicar qualquer protocolo.</p>
+        <div class="vitta-readout"><span>hidratação</span><b></b><span>textura</span><b></b><span>firmeza</span><b></b></div>
+      </div>
+    </section>
+    <section class="stats-band" aria-label="Indicadores Vitta Estética">
+      <article><strong data-counter data-target="3" data-pad="2">0</strong><span>etapas de avaliação</span></article><article><strong data-counter data-target="8" data-pad="2">0</strong><span>protocolos guiados</span></article><article><strong data-counter data-target="24" data-pad="2">0</strong><span>h para retorno</span></article>
+    </section>
+    <section class="vitta-diagnostic" id="scan">
+      <div><p class="eyebrow">Pré-avaliação</p><h2>A paciente informa objetivo, pele e prazo antes da consulta.</h2></div>
+      <form class="tool-panel lab-panel" data-brief-form>
+        <label>Objetivo<select name="objetivo"><option>Glow e hidratação</option><option>Manchas</option><option>Firmeza</option><option>Contorno corporal</option></select></label>
+        <label>Sensibilidade<select name="sensibilidade"><option>Baixa</option><option>Média</option><option>Alta</option><option>Não sei</option></select></label>
+        <label>Prazo<select name="prazo"><option>Evento próximo</option><option>30 dias</option><option>Plano trimestral</option></select></label>
+        <button class="button button-dark" type="submit">Gerar pré-avaliação</button>
+        <p class="tool-result" data-result></p>
+      </form>
+    </section>
+    <section class="vitta-protocols" id="protocols">
+      <article><span>01</span><h3>Pele</h3><p>Textura, hidratação e viço.</p></article>
+      <article><span>02</span><h3>Manchas</h3><p>Rotina progressiva e fotoproteção.</p></article>
+      <article><span>03</span><h3>Firmeza</h3><p>Tecnologia, manutenção e expectativa real.</p></article>
+    </section>
+    <section class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <h2>Agendar avaliação Vitta</h2>
+      <p>Conte o essencial e receba uma mensagem pronta para abrir no WhatsApp com contexto.</p>
+    </div>
+    <form class="lead-form" data-lead-form>
+      <label>Nome<input name="nome" required placeholder="Seu nome" /></label>
+      <label>Interesse<input name="interesse" required placeholder="Limpeza, manchas, firmeza, corporal..." /></label>
+      <button class="button button-dark" type="submit">Preparar mensagem</button>
+      <p class="form-feedback" data-feedback></p>
+    </form>
+  </section>
+  </main>
+    <footer class="site-footer"><span>Vitta Estética</span><span>Site, automação e captação por Elévia Tech</span></footer>
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20Vitta%20Est%C3%A9tica%20e%20quero%20atendimento." target="_blank" rel="noopener"><i data-lucide="phone-call"></i><span>WhatsApp</span></a>
+      <button class="assistant-toggle" data-assistant-toggle type="button" aria-label="Abrir assistente"><i data-lucide="sparkles"></i></button>
+    </div>
+    <section class="assistant-panel" data-assistant-panel>
+      <header><div><strong>Assistente Vitta Estética</strong><span>Pré-atendimento inteligente</span></div><button type="button" data-assistant-close aria-label="Fechar"><i data-lucide="x"></i></button></header>
+      <div class="assistant-messages" data-assistant-messages><div class="assistant-message bot">Oi. Posso organizar sua dúvida e levar para o atendimento já com contexto.</div></div>
+      <div class="assistant-quick"><button type="button" data-chat="agenda">Agenda</button><button type="button" data-chat="duvida">Tenho dúvida</button><button type="button" data-chat="orcamento">Quero atendimento</button></div>
+      <form class="assistant-form" data-assistant-form><input name="message" placeholder="Digite sua dúvida" autocomplete="off" /><button type="submit"><i data-lucide="send"></i></button></form>
+    </section>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

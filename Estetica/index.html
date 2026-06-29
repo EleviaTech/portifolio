@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Demo de site premium para clínica de estética avançada, com foco em tecnologia, naturalidade e agendamento."
+    />
+    <title>ClaraVita Estética Avançada</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="ClaraVita Estética Avançada">
+        <span class="brand-mark">CV</span>
+        <span>
+          <strong>ClaraVita</strong>
+          <small>Estética avançada</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#tratamentos">Tratamentos</a>
+        <a href="#metodo">Método</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="ghost-link" href="tel:+5511999990000">(11) 99999-0000</a>
+        <a class="button button-dark" href="#contato">Agendar</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-nav" aria-label="Menu mobile" data-mobile-nav>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#metodo">Método</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <main>
+      <section class="hero" id="inicio">
+        <img src="assets/hero-clinica-estetica.png" alt="Sala premium de estética avançada com equipamentos modernos" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Protocolos personalizados + tecnologia estética</p>
+          <h1>ClaraVita</h1>
+          <p class="hero-copy">
+            Clínica de estética avançada para quem busca pele luminosa, contorno refinado e resultados naturais com
+            acompanhamento profissional.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#contato">
+              <i data-lucide="calendar-check"></i>
+              Avaliação inicial
+            </a>
+            <a class="button button-quiet" href="#tratamentos">
+              <i data-lucide="sparkles"></i>
+              Ver tratamentos
+            </a>
+          </div>
+          <div class="hero-metrics" aria-label="Indicadores da clínica">
+            <span><strong>4.9</strong> avaliação média</span>
+            <span><strong>18k+</strong> atendimentos</span>
+            <span><strong>12</strong> tecnologias</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Diferenciais">
+        <div>
+          <i data-lucide="shield-check"></i>
+          <span>Anamnese completa</span>
+        </div>
+        <div>
+          <i data-lucide="scan-face"></i>
+          <span>Mapeamento facial</span>
+        </div>
+        <div>
+          <i data-lucide="activity"></i>
+          <span>Protocolos não invasivos</span>
+        </div>
+        <div>
+          <i data-lucide="badge-check"></i>
+          <span>Equipe especializada</span>
+        </div>
+      </section>
+
+      <section class="section treatments" id="tratamentos">
+        <div class="section-heading">
+          <p class="eyebrow">Tratamentos em destaque</p>
+          <h2>Planos pensados para resultado visível e rotina real.</h2>
+          <p>
+            Cada jornada combina avaliação, tecnologia, cosmecêuticos e manutenção. A demo mostra serviços com forte
+            apelo comercial para uma clínica moderna.
+          </p>
+        </div>
+
+        <div class="treatment-grid">
+          <article class="treatment-card">
+            <div class="icon-pill"><i data-lucide="waves"></i></div>
+            <h3>Skinbooster e glow care</h3>
+            <p>Hidratação profunda, textura mais uniforme e viço com protocolo progressivo.</p>
+            <span>A partir de R$ 390</span>
+          </article>
+          <article class="treatment-card accent">
+            <div class="icon-pill"><i data-lucide="circle-dot"></i></div>
+            <h3>Ultraformer corporal</h3>
+            <p>Firmeza e contorno com tecnologia de ultrassom micro e macrofocado.</p>
+            <span>Plano sob avaliação</span>
+          </article>
+          <article class="treatment-card">
+            <div class="icon-pill"><i data-lucide="sun-medium"></i></div>
+            <h3>Laser para manchas</h3>
+            <p>Clareamento gradual com controle de fototipo e rotina de proteção orientada.</p>
+            <span>A partir de R$ 520</span>
+          </article>
+          <article class="treatment-card dark">
+            <div class="icon-pill"><i data-lucide="leaf"></i></div>
+            <h3>Natural aging plan</h3>
+            <p>Tratamentos combinados para suavizar sinais sem alterar expressão.</p>
+            <span>Programa trimestral</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="method" id="metodo">
+        <div class="method-copy">
+          <p class="eyebrow">Método ClaraVita</p>
+          <h2>Diagnóstico antes da promessa.</h2>
+          <p>
+            A experiência começa com escuta, fotos padronizadas e leitura técnica da pele. O plano nasce de metas
+            realistas, agenda possível e manutenção acompanhada.
+          </p>
+          <a class="button button-dark" href="#contato">
+            <i data-lucide="clipboard-check"></i>
+            Começar avaliação
+          </a>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>01</span>
+            <h3>Consulta estratégica</h3>
+            <p>Histórico, sensibilidade, expectativas e contraindicações mapeadas.</p>
+          </div>
+          <div class="timeline-item">
+            <span>02</span>
+            <h3>Protocolo combinado</h3>
+            <p>Tecnologias e dermocosméticos integrados por prioridade clínica.</p>
+          </div>
+          <div class="timeline-item">
+            <span>03</span>
+            <h3>Acompanhamento</h3>
+            <p>Revisões, fotos evolutivas e ajustes de manutenção para longo prazo.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience" id="experiencia">
+        <div class="experience-media" aria-hidden="true">
+          <div class="device-panel">
+            <span class="status-dot"></span>
+            <strong>Skin Map 360</strong>
+            <small>hidratação 82% · textura +24%</small>
+            <div class="scan-line"></div>
+          </div>
+        </div>
+
+        <div class="experience-copy">
+          <p class="eyebrow">Experiência premium</p>
+          <h2>Uma clínica pensada para confiança, conforto e conversão.</h2>
+          <p>
+            Esta demo foi estruturada para vender credibilidade: linguagem de tecnologia, prova social, serviços claros
+            e chamada direta para avaliação.
+          </p>
+          <div class="feature-list">
+            <div>
+              <i data-lucide="lock-keyhole"></i>
+              <span>Privacidade em salas individuais</span>
+            </div>
+            <div>
+              <i data-lucide="timer-reset"></i>
+              <span>Agenda digital com confirmação rápida</span>
+            </div>
+            <div>
+              <i data-lucide="line-chart"></i>
+              <span>Evolução documentada por fotos técnicas</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="results">
+        <div class="quote">
+          <i data-lucide="quote"></i>
+          <p>
+            "O objetivo não é transformar o rosto, é recuperar qualidade de pele, presença e segurança sem perder
+            naturalidade."
+          </p>
+          <span>Dra. Marina Costa · Biomédica esteta</span>
+        </div>
+        <div class="stats-grid">
+          <div><strong>92%</strong><span>retornam para manutenção</span></div>
+          <div><strong>45min</strong><span>tempo médio da avaliação</span></div>
+          <div><strong>7 dias</strong><span>plano de cuidados pós-sessão</span></div>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <div class="contact-copy">
+          <p class="eyebrow">Agende sua avaliação</p>
+          <h2>Transforme interesse em consulta.</h2>
+          <p>
+            Formulário demonstrativo pronto para integrar com WhatsApp, CRM ou serviço de agendamento.
+          </p>
+          <div class="contact-details">
+            <span><i data-lucide="map-pin"></i> Jardins, São Paulo</span>
+            <span><i data-lucide="clock-3"></i> Seg a sáb · 8h às 20h</span>
+            <span><i data-lucide="instagram"></i> @claravita.estetica</span>
+          </div>
+        </div>
+
+        <form class="lead-form" data-lead-form>
+          <label>
+            Nome
+            <input name="nome" type="text" placeholder="Seu nome" required />
+          </label>
+          <label>
+            WhatsApp
+            <input name="whatsapp" type="tel" placeholder="(11) 99999-0000" required />
+          </label>
+          <label>
+            Interesse
+            <select name="interesse" required>
+              <option value="">Selecione</option>
+              <option>Qualidade da pele</option>
+              <option>Contorno facial</option>
+              <option>Tratamento corporal</option>
+              <option>Manchas e textura</option>
+            </select>
+          </label>
+          <button class="button button-dark" type="submit">
+            <i data-lucide="send"></i>
+            Solicitar contato
+          </button>
+          <p class="form-feedback" role="status" data-form-feedback></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>ClaraVita Estética Avançada</span>
+      <span>Demo para portfolio · GitHub Pages ready</span>
+    </footer>
+
+    <div class="floating-contact" aria-label="Canais rápidos">
+      <a
+        class="whatsapp-fab"
+        href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20da%20ClaraVita%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chamar no WhatsApp"
+      >
+        <i data-lucide="phone-call"></i>
+        <span>WhatsApp</span>
+      </a>
+
+      <button
+        class="assistant-fab"
+        type="button"
+        aria-label="Abrir assistente virtual"
+        aria-expanded="false"
+        data-assistant-toggle
+      >
+        <i data-lucide="bot"></i>
+      </button>
+    </div>
+
+    <section class="assistant-widget" aria-label="Assistente virtual ClaraVita" data-assistant-widget>
+      <header class="assistant-header">
+        <div>
+          <strong>Assistente Clara</strong>
+          <span>Respostas rápidas</span>
+        </div>
+        <button type="button" aria-label="Fechar assistente" data-assistant-close>
+          <i data-lucide="x"></i>
+        </button>
+      </header>
+
+      <div class="assistant-messages" data-assistant-messages>
+        <div class="assistant-message bot">
+          Oi! Posso tirar dúvidas sobre avaliação, tratamentos, valores e preparo. Escolha uma pergunta ou escreva abaixo.
+        </div>
+      </div>
+
+      <div class="assistant-quick">
+        <button type="button" data-question="avaliacao">Como funciona a avaliação?</button>
+        <button type="button" data-question="valores">Quais são os valores?</button>
+        <button type="button" data-question="dor">Os procedimentos doem?</button>
+        <button type="button" data-question="resultados">Quando vejo resultado?</button>
+      </div>
+
+      <form class="assistant-input" data-assistant-form>
+        <input type="text" name="pergunta" placeholder="Digite sua pergunta" autocomplete="off" />
+        <button type="submit" aria-label="Enviar pergunta">
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+    </section>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

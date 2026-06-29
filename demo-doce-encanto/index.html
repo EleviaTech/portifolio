@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Doce Encanto: Encomendas com gosto de detalhe." />
+    <meta property="og:title" content="Doce Encanto | Confeitaria" />
+    <meta property="og:description" content="Ocasião, tamanho, sabor e retirada entram organizados antes da conversa no WhatsApp." />
+    <meta name="theme-color" content="#301916" />
+    <title>Doce Encanto | Confeitaria</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="premium-page demo-doce-encanto" style="--ink:#301916;--accent:#c66f5f;--paper:#fff5ef;--soft:#f5d4c7;--deep:#7d352c">
+    <div class="motion-field" aria-hidden="true"><span></span><span></span><span></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top"><span class="brand-mark">DE</span><span><strong>Doce Encanto</strong><small>Confeitaria</small></span></a>
+      <nav class="desktop-nav"><a href="#atelier">Atelier</a><a href="#order">Encomenda</a><a href="#menu">Cardápio</a></nav>
+      <div class="header-actions"><a class="button button-primary" href="#contact"><i data-lucide="message-circle"></i>Contato</a><button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu"><i data-lucide="menu"></i></button></div>
+    </header>
+    <nav class="mobile-nav" data-mobile-nav><a href="#atelier">Atelier</a><a href="#order">Encomenda</a><a href="#menu">Cardápio</a></nav>
+    <main id="top">
+    <section class="doce-hero">
+      <div><p class="eyebrow">Confeitaria sob encomenda</p><h1>Encomendas com gosto de detalhe.</h1><p>Ocasião, tamanho, sabor e retirada entram organizados antes da conversa no WhatsApp.</p><a class="button button-primary" href="#order">Montar pedido</a></div>
+      <div class="dessert-stage"><img  src="assets/hero.png" alt="Doce Encanto - Confeitaria" /><span>feito sob briefing</span></div>
+    </section>
+    <section class="stats-band" aria-label="Indicadores Doce Encanto">
+      <article><strong data-counter data-target="4" data-pad="2">0</strong><span>ocasiões</span></article><article><strong data-counter data-target="12" data-pad="2">0</strong><span>combinações</span></article><article><strong data-counter data-target="1" data-pad="2">0</strong><span>pedido organizado</span></article>
+    </section>
+    <section class="doce-atelier" id="atelier"><article><img  src="assets/hero.png" alt="Doce Encanto - Confeitaria" /><h3>Bolos afetivos</h3></article><article><img  src="assets/hero.png" alt="Doce Encanto - Confeitaria" /><h3>Doces finos</h3></article><article><img  src="assets/hero.png" alt="Doce Encanto - Confeitaria" /><h3>Eventos</h3></article></section>
+    <section class="doce-order" id="order"><div><p class="eyebrow">Pedido guiado</p><h2>Data, tamanho e sabor antes da conversa.</h2></div><form class="tool-panel" data-brief-form><label>Ocasião<select name="ocasiao"><option>Aniversário</option><option>Casamento</option><option>Corporativo</option><option>Presente</option></select></label><label>Tamanho<select name="tamanho"><option>10 pessoas</option><option>25 pessoas</option><option>50 pessoas</option><option>Evento grande</option></select></label><label>Sabor<select name="sabor"><option>Chocolate intenso</option><option>Baunilha com frutas</option><option>Ninho com morango</option><option>Red velvet</option></select></label><button class="button button-dark" type="submit">Gerar encomenda</button><p class="tool-result" data-result></p></form></section>
+    <section class="doce-menu" id="menu"><span>bolo vulcão</span><span>tartelete</span><span>brigadeiro belga</span><span>bem-casado</span></section>
+    <section class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <h2>Pedir orçamento Doce Encanto</h2>
+      <p>Conte o essencial e receba uma mensagem pronta para abrir no WhatsApp com contexto.</p>
+    </div>
+    <form class="lead-form" data-lead-form>
+      <label>Nome<input name="nome" required placeholder="Seu nome" /></label>
+      <label>Interesse<input name="interesse" required placeholder="Bolo, doces, data do evento..." /></label>
+      <button class="button button-dark" type="submit">Preparar mensagem</button>
+      <p class="form-feedback" data-feedback></p>
+    </form>
+  </section>
+  </main>
+    <footer class="site-footer"><span>Doce Encanto</span><span>Site, automação e captação por Elévia Tech</span></footer>
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20Doce%20Encanto%20e%20quero%20atendimento." target="_blank" rel="noopener"><i data-lucide="phone-call"></i><span>WhatsApp</span></a>
+      <button class="assistant-toggle" data-assistant-toggle type="button" aria-label="Abrir assistente"><i data-lucide="sparkles"></i></button>
+    </div>
+    <section class="assistant-panel" data-assistant-panel>
+      <header><div><strong>Assistente Doce Encanto</strong><span>Pré-atendimento inteligente</span></div><button type="button" data-assistant-close aria-label="Fechar"><i data-lucide="x"></i></button></header>
+      <div class="assistant-messages" data-assistant-messages><div class="assistant-message bot">Oi. Posso organizar sua dúvida e levar para o atendimento já com contexto.</div></div>
+      <div class="assistant-quick"><button type="button" data-chat="agenda">Agenda</button><button type="button" data-chat="duvida">Tenho dúvida</button><button type="button" data-chat="orcamento">Quero atendimento</button></div>
+      <form class="assistant-form" data-assistant-form><input name="message" placeholder="Digite sua dúvida" autocomplete="off" /><button type="submit"><i data-lucide="send"></i></button></form>
+    </section>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

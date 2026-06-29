@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Demo de site para salão de beleza premium Studio Lumina, com agenda, serviços, galeria, prova social e WhatsApp."
+    />
+    <meta property="og:title" content="Studio Lumina | Salão de Beleza" />
+    <meta property="og:description" content="Agenda, vitrine de serviços, prova social, galeria e atendimento pelo WhatsApp." />
+    <meta name="theme-color" content="#181515" />
+    <title>Studio Lumina | Salão de Beleza</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Studio Lumina">
+        <span class="brand-mark">SL</span>
+        <span><strong>Studio Lumina</strong><small>hair · beauty · care</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="ghost-link" href="tel:+5511999990000">(11) 99999-0000</a>
+        <a class="button button-dark" href="#agenda"><i data-lucide="calendar-days"></i>Agendar</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-nav" data-mobile-nav aria-label="Menu mobile">
+      <a href="#servicos">Serviços</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <main>
+      <section class="hero" id="inicio">
+        <img src="assets/hero-studio-lumina.png" alt="Salão de beleza premium com espelhos, cadeiras e iluminação sofisticada" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Beleza estratégica · agenda inteligente</p>
+          <h1>Studio Lumina</h1>
+          <p class="hero-copy">
+            Um salão boutique para cabelos com presença, atendimento cuidadoso e agenda pensada para transformar
+            desejo em horário marcado.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#agenda"><i data-lucide="calendar-check"></i>Escolher horário</a>
+            <a class="button button-quiet" href="#servicos"><i data-lucide="sparkles"></i>Ver serviços</a>
+          </div>
+          <div class="hero-proof">
+            <span><strong>4.9</strong> avaliação média</span>
+            <span><strong>+3k</strong> transformações</span>
+            <span><strong>48h</strong> agenda confirmada</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-strip" aria-label="Atalhos de agendamento">
+        <button type="button" data-service-jump="corte"><i data-lucide="scissors"></i><span>Corte</span></button>
+        <button type="button" data-service-jump="cor"><i data-lucide="paintbrush"></i><span>Cor</span></button>
+        <button type="button" data-service-jump="tratamento"><i data-lucide="droplets"></i><span>Tratamento</span></button>
+        <button type="button" data-service-jump="penteado"><i data-lucide="gem"></i><span>Penteado</span></button>
+      </section>
+
+      <section class="section services" id="servicos">
+        <div class="section-heading">
+          <p class="eyebrow">Vitrine de serviços</p>
+          <h2>Serviços claros, bonitos e fáceis de escolher.</h2>
+          <p>
+            A demo mostra como um salão pode vender melhor quando cada serviço tem promessa, tempo estimado e chamada
+            direta para agenda.
+          </p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card" data-service-card="corte">
+            <div class="icon-pill"><i data-lucide="scissors"></i></div>
+            <h3>Corte assinatura</h3>
+            <p>Visagismo leve, acabamento polido e finalização para rotina real.</p>
+            <span>60 min · feminino e masculino</span>
+          </article>
+          <article class="service-card featured" data-service-card="cor">
+            <div class="icon-pill"><i data-lucide="paintbrush"></i></div>
+            <h3>Morena iluminada</h3>
+            <p>Diagnóstico de tom, técnica personalizada e brilho preservado.</p>
+            <span>Consulta de cor obrigatória</span>
+          </article>
+          <article class="service-card" data-service-card="tratamento">
+            <div class="icon-pill"><i data-lucide="droplets"></i></div>
+            <h3>Cronograma Lumina</h3>
+            <p>Hidratação, nutrição e reconstrução com plano de manutenção.</p>
+            <span>Pacote mensal</span>
+          </article>
+          <article class="service-card dark" data-service-card="penteado">
+            <div class="icon-pill"><i data-lucide="gem"></i></div>
+            <h3>Produção evento</h3>
+            <p>Penteado, escova e acabamento premium para ocasiões especiais.</p>
+            <span>Noiva · festa · editorial</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="schedule" id="agenda">
+        <div class="schedule-copy">
+          <p class="eyebrow">Agenda guiada</p>
+          <h2>Escolha intenção, profissional e melhor janela.</h2>
+          <p>
+            Uma agenda simples reduz troca de mensagens, organiza o atendimento e abre o WhatsApp com contexto pronto.
+          </p>
+          <div class="schedule-note">
+            <i data-lucide="info"></i>
+            <span>Demo estática: o botão gera uma mensagem pronta para WhatsApp.</span>
+          </div>
+        </div>
+        <form class="booking-form" data-booking-form>
+          <label>
+            Serviço
+            <select name="servico" required>
+              <option value="">Selecione</option>
+              <option>Corte assinatura</option>
+              <option>Morena iluminada</option>
+              <option>Cronograma Lumina</option>
+              <option>Produção evento</option>
+            </select>
+          </label>
+          <label>
+            Profissional
+            <select name="profissional" required>
+              <option value="">Selecione</option>
+              <option>Lia · cortes e finalização</option>
+              <option>Maya · cor e iluminação</option>
+              <option>Nina · tratamentos</option>
+            </select>
+          </label>
+          <label>
+            Melhor horário
+            <select name="horario" required>
+              <option value="">Selecione</option>
+              <option>Manhã · 9h às 12h</option>
+              <option>Tarde · 13h às 17h</option>
+              <option>Noite · 18h às 20h</option>
+              <option>Sábado</option>
+            </select>
+          </label>
+          <button class="button button-dark" type="submit"><i data-lucide="message-circle"></i>Montar mensagem</button>
+          <p class="form-feedback" data-booking-feedback role="status"></p>
+        </form>
+      </section>
+
+      <section class="gallery-section" id="galeria">
+        <div class="section-heading compact">
+          <p class="eyebrow">Galeria</p>
+          <h2>Um feed visual pensado para transformar inspiração em agendamento.</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-item tall"><span>Brunette glow</span></article>
+          <article class="gallery-item"><span>Bob polido</span></article>
+          <article class="gallery-item rose"><span>Color refresh</span></article>
+          <article class="gallery-item champagne"><span>Wedding hair</span></article>
+          <article class="gallery-item wide"><span>Tratamento brilho</span></article>
+        </div>
+      </section>
+
+      <section class="proof" id="depoimentos">
+        <div class="quote-card">
+          <i data-lucide="quote"></i>
+          <p>"Entrei pedindo só uma mudança e saí com um plano de cuidado. O atendimento foi leve, técnico e lindo."</p>
+          <span>Camila R. · cliente Lumina</span>
+        </div>
+        <div class="review-stack">
+          <article><strong>98%</strong><span>confirmam retorno</span></article>
+          <article><strong>4.9</strong><span>nota média nas avaliações</span></article>
+          <article><strong>12k</strong><span>seguidores impactados</span></article>
+        </div>
+      </section>
+
+      <section class="team">
+        <div class="section-heading compact">
+          <p class="eyebrow">Equipe</p>
+          <h2>Especialistas com agenda, assinatura e autoridade.</h2>
+        </div>
+        <div class="team-grid">
+          <article><span>LC</span><h3>Lia Castro</h3><p>Cortes, visagismo e finalização.</p></article>
+          <article><span>MA</span><h3>Maya Alves</h3><p>Mechas, cor e transformação.</p></article>
+          <article><span>NO</span><h3>Nina Oliveira</h3><p>Tratamentos e saúde capilar.</p></article>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <div>
+          <p class="eyebrow">Atendimento</p>
+          <h2>Pronta para marcar seu momento Lumina?</h2>
+          <p>
+            A demo pode ser integrada depois com agenda real, CRM, confirmação automática e lembrete de horário.
+          </p>
+          <div class="contact-list">
+            <span><i data-lucide="map-pin"></i> Vila Madalena, São Paulo</span>
+            <span><i data-lucide="clock-3"></i> Ter a sáb · 9h às 20h</span>
+            <span><i data-lucide="instagram"></i> @studiolumina.beauty</span>
+          </div>
+        </div>
+        <a class="contact-card" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20do%20Studio%20Lumina%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+          <i data-lucide="phone-call"></i>
+          <strong>Chamar no WhatsApp</strong>
+          <span>Mensagem pronta com origem do site</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Studio Lumina</span>
+      <span>Demo criada para portfolio · GitHub Pages ready</span>
+    </footer>
+
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Lumina." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+        <i data-lucide="phone-call"></i><span>WhatsApp</span>
+      </a>
+      <button class="assistant-toggle" type="button" aria-label="Abrir assistente" aria-expanded="false" data-assistant-toggle>
+        <i data-lucide="bot"></i>
+      </button>
+    </div>
+
+    <section class="assistant-panel" aria-label="Assistente virtual Studio Lumina" data-assistant-panel>
+      <header>
+        <div><strong>Assistente Lumina</strong><span>Pré-atendimento de beleza</span></div>
+        <button type="button" aria-label="Fechar assistente" data-assistant-close><i data-lucide="x"></i></button>
+      </header>
+      <div class="assistant-messages" data-assistant-messages>
+        <div class="assistant-message bot">Oi! Posso te ajudar a escolher serviço, entender preparo ou montar uma mensagem para agendamento.</div>
+      </div>
+      <div class="assistant-quick">
+        <button type="button" data-chat="corte">Quero cortar</button>
+        <button type="button" data-chat="cor">Quero iluminar</button>
+        <button type="button" data-chat="tratamento">Meu cabelo está danificado</button>
+        <button type="button" data-chat="agenda">Ver agenda</button>
+      </div>
+      <form class="assistant-form" data-assistant-form>
+        <input name="message" type="text" placeholder="Digite sua dúvida" autocomplete="off" />
+        <button type="submit" aria-label="Enviar"><i data-lucide="send"></i></button>
+      </form>
+    </section>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Studio Lumina">
+  <rect width="64" height="64" rx="16" fill="#272323"/>
+  <path d="M18 44c5 4 14 5 19 1 4-3 3-8-3-10l-6-2c-8-3-10-9-5-14 6-6 18-5 24 1l-5 7c-4-4-11-5-14-2-3 2-2 5 3 7l6 2c9 3 11 10 5 16-7 7-21 6-29 0l5-6z" fill="#fff"/>
+  <path d="M45 14h7v36H31v-7h14V14z" fill="#d8b98c"/>
+</svg>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Sorriso Prime: Do incômodo ao atendimento certo." />
+    <meta property="og:title" content="Sorriso Prime | Odontologia" />
+    <meta property="og:description" content="Triagem clara para separar urgência, estética, prevenção e planejamento odontológico." />
+    <meta name="theme-color" content="#0f263f" />
+    <title>Sorriso Prime | Odontologia</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="premium-page demo-sorriso-prime" style="--ink:#0f263f;--accent:#2f81b7;--paper:#f2f9ff;--soft:#d8edf7;--deep:#103c62">
+    <div class="motion-field" aria-hidden="true"><span></span><span></span><span></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top"><span class="brand-mark">SP</span><span><strong>Sorriso Prime</strong><small>Odontologia</small></span></a>
+      <nav class="desktop-nav"><a href="#triage">Triagem</a><a href="#care">Tratamentos</a><a href="#contact">Consulta</a></nav>
+      <div class="header-actions"><a class="button button-primary" href="#contact"><i data-lucide="message-circle"></i>Contato</a><button class="menu-toggle" data-menu-toggle type="button" aria-label="Abrir menu"><i data-lucide="menu"></i></button></div>
+    </header>
+    <nav class="mobile-nav" data-mobile-nav><a href="#triage">Triagem</a><a href="#care">Tratamentos</a><a href="#contact">Consulta</a></nav>
+    <main id="top">
+    <section class="sorriso-hero">
+      <div class="sorriso-panel">
+        <p class="eyebrow">Clínica odontológica</p>
+        <h1>Do incômodo ao atendimento certo.</h1>
+        <p>Triagem clara para separar urgência, estética, prevenção e planejamento odontológico.</p>
+        <a class="button button-primary" href="#triage"><i data-lucide="stethoscope"></i>Iniciar triagem</a>
+      </div>
+      <figure><img  src="assets/hero.png" alt="Sorriso Prime - Odontologia" /><div class="smile-meter"><span>urgência</span><b></b><span>estética</span><b></b></div></figure>
+    </section>
+    <section class="stats-band" aria-label="Indicadores Sorriso Prime">
+      <article><strong data-counter data-target="3" data-pad="2">0</strong><span>níveis de urgência</span></article><article><strong data-counter data-target="5" data-pad="2">0</strong><span>especialidades</span></article><article><strong data-counter data-target="1" data-pad="2">0</strong><span>triagem objetiva</span></article>
+    </section>
+    <section class="sorriso-triage" id="triage">
+      <div><p class="eyebrow">Triagem segura</p><h2>Sintoma, objetivo e janela de atendimento.</h2></div>
+      <form class="tool-panel dental-panel" data-brief-form>
+        <label>Motivo<select name="motivo"><option>Dor ou sensibilidade</option><option>Limpeza preventiva</option><option>Clareamento</option><option>Implante ou planejamento</option></select></label>
+        <label>Urgência<select name="urgencia"><option>Hoje</option><option>Esta semana</option><option>Sem urgência</option></select></label>
+        <button class="button button-dark" type="submit">Gerar contato</button>
+        <p class="tool-result" data-result></p>
+      </form>
+    </section>
+    <section class="sorriso-care" id="care"><article><h3>Prevenção</h3><p>Rotina e acompanhamento.</p></article><article><h3>Estética</h3><p>Clareamento, lentes e alinhadores.</p></article><article><h3>Reabilitação</h3><p>Implantes e planejamento.</p></article></section>
+    <section class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <h2>Agendar consulta Sorriso Prime</h2>
+      <p>Conte o essencial e receba uma mensagem pronta para abrir no WhatsApp com contexto.</p>
+    </div>
+    <form class="lead-form" data-lead-form>
+      <label>Nome<input name="nome" required placeholder="Seu nome" /></label>
+      <label>Interesse<input name="interesse" required placeholder="Dor, limpeza, clareamento, implante..." /></label>
+      <button class="button button-dark" type="submit">Preparar mensagem</button>
+      <p class="form-feedback" data-feedback></p>
+    </form>
+  </section>
+  </main>
+    <footer class="site-footer"><span>Sorriso Prime</span><span>Site, automação e captação por Elévia Tech</span></footer>
+    <div class="floating-actions">
+      <a class="whatsapp-fab" href="https://wa.me/5511999990000?text=Oi%2C%20vim%20pelo%20site%20Sorriso%20Prime%20e%20quero%20atendimento." target="_blank" rel="noopener"><i data-lucide="phone-call"></i><span>WhatsApp</span></a>
+      <button class="assistant-toggle" data-assistant-toggle type="button" aria-label="Abrir assistente"><i data-lucide="sparkles"></i></button>
+    </div>
+    <section class="assistant-panel" data-assistant-panel>
+      <header><div><strong>Assistente Sorriso Prime</strong><span>Pré-atendimento inteligente</span></div><button type="button" data-assistant-close aria-label="Fechar"><i data-lucide="x"></i></button></header>
+      <div class="assistant-messages" data-assistant-messages><div class="assistant-message bot">Oi. Posso organizar sua dúvida e levar para o atendimento já com contexto.</div></div>
+      <div class="assistant-quick"><button type="button" data-chat="agenda">Agenda</button><button type="button" data-chat="duvida">Tenho dúvida</button><button type="button" data-chat="orcamento">Quero atendimento</button></div>
+      <form class="assistant-form" data-assistant-form><input name="message" placeholder="Digite sua dúvida" autocomplete="off" /><button type="submit"><i data-lucide="send"></i></button></form>
+    </section>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
